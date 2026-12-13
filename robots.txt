@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://yasmin-glick.github.io/sitemap.xml
