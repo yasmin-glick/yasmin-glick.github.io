@@ -1,8 +1,8 @@
 ---
 layout: about
-title: home
+title: Home
 permalink: /
-subtitle: Computer Science | University of Pittsburgh
+subtitle: Computer Science Major | Information Science Minor
 
 profile:
   align: right
@@ -15,25 +15,24 @@ social: false
 
 announcements:
   enabled: false
-  scrollable: false
-  limit: 5
 
 latest_posts:
   enabled: false
-  scrollable: false
-  limit: 3
 ---
 
-## Welcome!
+## Hi, I'm Yasmin!
 
-[Write your short personal introduction here.]
+I'm a Computer Science major with a minor in Information Science at the University of Pittsburgh. I have interests in cybersecurity, particularly network security, vulnerability management, and protecting computer systems. 
 
-## Interests
+## Technical Interests
 
 - Cybersecurity
-- Artificial Intelligence
-- Software Development
+- Network Security
+- Vulnerability Management
+- Secure Software Development
 
-## Selected Work
+## Selected Projects
 
-[View my projects](/projects/)
+[Explore my projects](/projects/)
+
+[View my resume](/cv/)
