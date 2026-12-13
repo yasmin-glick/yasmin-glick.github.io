@@ -6,7 +6,7 @@ subtitle: Computer Science | University of Pittsburgh
 
 profile:
   align: right
-  image: prof_pic.jpg
+  image: yasmin.jpg
   image_circular: false
   more_info:
 
