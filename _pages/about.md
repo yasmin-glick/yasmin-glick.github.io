@@ -33,6 +33,11 @@ I'm a Computer Science major with a minor in Information Science at the Universi
 
 ## Selected Projects
 
-[Explore my projects](/projects/)
+<div class="row">
+    {% assign sorted_projects = site.projects | sort: "importance" %}
+    {% for project in sorted_projects limit:3 %}
+        {% include projects.liquid %}
+    {% endfor %}
+</div>
 
-[View my resume](/cv/)
+[View all projects](/projects/)
